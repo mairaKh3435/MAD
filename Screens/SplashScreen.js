@@ -27,7 +27,7 @@ const SplashScreen = ({ navigation }) => {
           style={styles.logoContainer}
         >
           <Image
-            source={require("./assets/Applogo.png")}
+            source={require("../assets/Applogo.png")}
             style={styles.logo}
             resizeMode="contain"
           />
